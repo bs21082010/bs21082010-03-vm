@@ -8,6 +8,9 @@ A stack-based virtual machine with an assembler, control flow, function calls, l
 - **Category:** University-grade mini systems project
 - **Language:** Python 3
 
+## GitHub repository
+https://github.com/bs21082010/bs21082010-03-vm
+
 ## Repository structure
 - Source code: `vm.py`
 - `run.sh` / `test.sh` — executable entrypoints

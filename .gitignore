@@ -1,6 +1,5 @@
-__pycache__/
-*.pyc
-*.pyo
+bin/
+obj/
 *.bin
 .DS_Store
 *.log
